@@ -30,15 +30,15 @@
     "node": "^24.11"
   },
   "dependencies": {
-    "tough-cookie": "^6.0.1"
+    "tough-cookie": "^6.0.2"
   },
   "devDependencies": {
-    "@annangela/eslint-config": "^11.0.0",
-    "@types/node": "^24.10.1",
-    "clawhub": "0.9.0",
-    "esbuild": "^0.28.0",
-    "types-mediawiki-api": "^2.0.0",
-    "typescript": "^6.0.2",
-    "vitest": "^4.1.4"
+    "@annangela/eslint-config": "^15.0.0",
+    "@types/node": "^26.1.0",
+    "clawhub": "0.23.1",
+    "esbuild": "^0.28.1",
+    "types-mediawiki-api": "^2.1.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.10"
   }
 }
